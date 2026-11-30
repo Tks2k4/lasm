@@ -11,7 +11,7 @@ sources:
 aiGenerated: true
 ---
 
-> **Generated** by [`scripts/evidence/page.mjs`](../../scripts/evidence/page.mjs) at **2026-11-28 18:24:59 UTC** from commit `c4085b5fb1`, and regenerated Monday to Saturday by [`evidence-page.yml`](../../.github/workflows/evidence-page.yml). Do not edit it by hand. The same facts, machine-readable: [`test-evidence.json`](../../docs/evidence/test-evidence.json).
+> **Generated** by [`scripts/evidence/page.mjs`](../../scripts/evidence/page.mjs) at **2026-11-30 23:41:34 UTC** from commit `4e114bf8ab`, and regenerated Monday to Saturday by [`evidence-page.yml`](../../.github/workflows/evidence-page.yml). Do not edit it by hand. The same facts, machine-readable: [`test-evidence.json`](../../docs/evidence/test-evidence.json).
 
 This page collects the evidence behind Lasm in one place. Each section has two parts:
 
@@ -26,12 +26,12 @@ How each layer works, and what it cannot catch, is in [How Lasm is tested](../..
 
 | # | Item | Status | Measured |
 | --- | --- | --- | --- |
-| 1 | Platforms | **not met** | 0 of 13 platforms at L3 (not: Node.js 24+ at L1, Bun / Deno at L1, Cloudflare Workers at L1, Vercel Functions / Vercel Edge at L1, Netlify Functions / Netlify Edge at L1, Deno Deploy at L1, Supabase Edge Functions at no level, AWS Lambda at no level, Azure Functions at L1, Google Cloud Functions at L1, Fastly Compute at L1, WASI / wasi-http / Spin at L1, Browsers at L1) |
+| 1 | Platforms | **not met** | 0 of 13 platforms at L3 (not: Node.js 24+ at no level, Bun / Deno at no level, Cloudflare Workers at no level, Vercel Functions / Vercel Edge at no level, Netlify Functions / Netlify Edge at no level, Deno Deploy at no level, Supabase Edge Functions at no level, AWS Lambda at no level, Azure Functions at no level, Google Cloud Functions at no level, Fastly Compute at no level, WASI / wasi-http / Spin at no level, Browsers at no level) |
 | 2 | Mutation | **met** | 23 of 23 modules passed at 80 % or more in the latest nightly run (lowest 80.6 %) |
-| 3 | Coverage | **met** | 98.29 % of lines (139 files; the goal is 75 %); all 2 files at 0 % are named with the integration workflows that run them (docs/evidence/coverage-baseline.json) |
-| 4 | Campaigns | **observed** | 0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-11-28: differential.yml failure; fuzz.yml failure; fuzz.yml failure; dst-nightly.yml failure |
-| 5 | Flakes | **met** | no test is quarantined, and none was since 2026-11-14 (test/quarantine.json's git history) |
-| 6 | Apps | **not met** | 49 of 50 claimed platforms of 5 apps pass the app's outside oracle in CI (not: conduit on Supabase Edge Functions) |
+| 3 | Coverage | **not measured** | no unit-suite coverage in the latest nightly run |
+| 4 | Campaigns | **observed** | 0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml` (no runs yet) |
+| 5 | Flakes | **met** | no test is quarantined, and none was since 2026-11-16 (test/quarantine.json's git history) |
+| 6 | Apps | **not met** | 32 of 50 claimed platforms of 5 apps pass the app's outside oracle in CI (not: conduit on Node 24 and 26; conduit on Bun 1.4.4; conduit on Deno 2.9.6; conduit on Docker; conduit on AWS Lambda (.zip, `nodejs24.x`); conduit on AWS Lambda (container image); conduit on Vercel Functions; conduit on Netlify Functions; conduit on Azure Functions; conduit on Google Cloud Functions; conduit on Cloudflare Workers; conduit on Vercel Edge; conduit on Netlify Edge; conduit on Deno Deploy; conduit on Supabase Edge Functions; conduit on Fastly Compute; conduit on wasi-http: wasmtime; conduit on wasi-http: Spin) |
 | 7 | Propositions | **not met** | the lint is green; 9 of 10 fuzz oracles and 44 of 44 properties name a proposition; 28 candidates, 242 proved propositions |
 | 8 | Differential fuzzing | **met** | model differentials in CI: `serverless-http`, `ui-decode`, `lasm-js-wire`, `project-files`; generated feature programs: yes; coverage feedback for generated programs: in the repository, no guided nightly campaign read yet; generated: `Thunk`, `ST`, `FloatArray`, structures with many fields |
 
@@ -45,40 +45,87 @@ Lasm is "rock solid" when items 1–3 and 5–8 of the [exit bar](../../docs/TES
 
 | Platform | Level | L0 | L1 | L2 | L3 |
 | --- | --- | --- | --- | --- | --- |
-| Node.js 24+ | **L1** | yes | yes | no | no |
-| Bun / Deno | **L1** | yes | yes | no | none yet |
-| Cloudflare Workers | **L1** | yes | yes | no | yes |
-| Vercel Functions / Vercel Edge | **L1** | yes | yes | no | none yet |
-| Netlify Functions / Netlify Edge | **L1** | yes | yes | no | none yet |
-| Deno Deploy | **L1** | yes | yes | no | none yet |
+| Node.js 24+ | **—** | no | no | no | no |
+| Bun / Deno | **—** | no | no | no | none yet |
+| Cloudflare Workers | **—** | no | no | no | no |
+| Vercel Functions / Vercel Edge | **—** | no | no | no | none yet |
+| Netlify Functions / Netlify Edge | **—** | no | no | no | none yet |
+| Deno Deploy | **—** | no | no | no | none yet |
 | Supabase Edge Functions | **—** | no | no | no | none yet |
 | AWS Lambda | **—** | no | no | no | none yet |
-| Azure Functions | **L1** | yes | yes | no | none yet |
-| Google Cloud Functions | **L1** | yes | yes | no | none yet |
-| Fastly Compute | **L1** | yes | yes | no | none yet |
-| WASI / wasi-http / Spin | **L1** | yes | yes | no | none yet |
-| Browsers | **L1** | yes | yes | no | no |
+| Azure Functions | **—** | no | no | no | none yet |
+| Google Cloud Functions | **—** | no | no | no | none yet |
+| Fastly Compute | **—** | no | no | no | none yet |
+| WASI / wasi-http / Spin | **—** | no | no | no | none yet |
+| Browsers | **—** | no | no | no | no |
 
 What keeps each platform from its next level:
 
-- Node.js 24+, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Bun / Deno, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Cloudflare Workers, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Vercel Functions / Vercel Edge, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Netlify Functions / Netlify Edge, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Deno Deploy, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Supabase Edge Functions, L0: `conduit-platforms.yml` job `/^Supabase Edge Functions /`: Supabase Edge Functions (supabase start, supabase functions serve; Postgres): failure ([run](https://github.com/Millillion/lasm/actions/runs/45556222449))
-- Supabase Edge Functions, L1: `conduit-platforms.yml` job `/^Supabase Edge Functions /`: Supabase Edge Functions (supabase start, supabase functions serve; Postgres): failure ([run](https://github.com/Millillion/lasm/actions/runs/45556222449))
-- Supabase Edge Functions, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Supabase Edge Functions, L2: `conduit-platforms.yml` job `/^Supabase Edge Functions /`: Supabase Edge Functions (supabase start, supabase functions serve; Postgres): failure ([run](https://github.com/Millillion/lasm/actions/runs/45556222449))
+- Node.js 24+, L0: `release-checks.yml` job `/^candidate / platform / build on /`: no main-branch run has this job
+- Node.js 24+, L1: `release-checks.yml` job `/^candidate / templates / templates /`: no main-branch run has this job
+- Node.js 24+, L1: `release-checks.yml` job `/^candidate / (linux|darwin|windows)-[a-z0-9]+ / installed$/`: no main-branch run has this job
+- Node.js 24+, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Node.js 24+, L2: `differential.yml` job `/^equivalence \(/`: no main-branch run has this job
+- Node.js 24+, L3: `conduit.yml` job `/^(API|E2E) on Node/`: E2E on Node, chromium: failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626622))
+- Node.js 24+, L3: `folio-nightly.yml` job `/^fuzz$/`: no main-branch run has this job
+- Node.js 24+, L3: `porter-nightly.yml` job `/^40 minutes of fuzzing$/`: no main-branch run has this job
+- Bun / Deno, L0: `release-checks.yml` job `/^edge / Bun and Deno /`: no main-branch run has this job
+- Bun / Deno, L1: `bun-deno-published.yml` job `/^Published packages with Bun and Deno /`: Published packages with Bun and Deno darwin-arm64: cancelled ([run](https://github.com/Tks2k4/lasm/actions/runs/46528804520))
+- Bun / Deno, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Bun / Deno, L2: `differential.yml` job `/^equivalence \(/`: no main-branch run has this job
+- Bun / Deno, L2: `conduit-platforms.yml` job `/^Deno 2\./`: Deno 2.9.6 (node:sqlite): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Cloudflare Workers, L0: `release-checks.yml` job `/^edge / workers$/`: no main-branch run has this job
+- Cloudflare Workers, L1: `release-checks.yml` job `/^fullstack / Workers /`: no main-branch run has this job
+- Cloudflare Workers, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Cloudflare Workers, L2: `differential.yml` job `/^equivalence \(/`: no main-branch run has this job
+- Cloudflare Workers, L3: `conduit.yml` job `/^(API|E2E) on Cloudflare Workers /`: E2E on Cloudflare Workers (wrangler dev, local D1), chromium: failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626622))
+- Cloudflare Workers, L3: `folio-nightly.yml` job `/^fuzz-workers$/`: no main-branch run has this job
+- Cloudflare Workers, L3: `porter-nightly.yml` job `/^40 minutes of fuzzing on Cloudflare Workers$/`: no main-branch run has this job
+- Cloudflare Workers, L3: `dst-nightly.yml` job `/^ledger on Cloudflare Workers \(wrangler dev\), random seeds$/`: no main-branch run has this job
+- Vercel Functions / Vercel Edge, L0: `conduit-platforms.yml` job `/^Vercel (Functions|Edge) /`: Vercel Functions (vercel build offline, Vercel's Node launcher): failure; Vercel Edge (vercel build offline, edge-runtime): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Vercel Functions / Vercel Edge, L1: `conduit-platforms.yml` job `/^Vercel (Functions|Edge) /`: Vercel Functions (vercel build offline, Vercel's Node launcher): failure; Vercel Edge (vercel build offline, edge-runtime): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Vercel Functions / Vercel Edge, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Vercel Functions / Vercel Edge, L2: `conduit-platforms.yml` job `/^Vercel (Functions|Edge) /`: Vercel Functions (vercel build offline, Vercel's Node launcher): failure; Vercel Edge (vercel build offline, edge-runtime): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Netlify Functions / Netlify Edge, L0: `conduit-platforms.yml` job `/^Netlify (Functions|Edge) /`: Netlify Edge (netlify build offline; Deno with Netlify Blobs' local server): failure; Netlify Functions (netlify build offline; Netlify's bootstrap in the Lambda Node 24 image): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Netlify Functions / Netlify Edge, L1: `conduit-platforms.yml` job `/^Netlify (Functions|Edge) /`: Netlify Edge (netlify build offline; Deno with Netlify Blobs' local server): failure; Netlify Functions (netlify build offline; Netlify's bootstrap in the Lambda Node 24 image): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Netlify Functions / Netlify Edge, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Netlify Functions / Netlify Edge, L2: `conduit-platforms.yml` job `/^Netlify (Functions|Edge) /`: Netlify Edge (netlify build offline; Deno with Netlify Blobs' local server): failure; Netlify Functions (netlify build offline; Netlify's bootstrap in the Lambda Node 24 image): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Deno Deploy, L0: `conduit-platforms.yml` job `/^Deno Deploy /`: Deno Deploy (Deno 2.9.6, Deno KV): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Deno Deploy, L1: `conduit-platforms.yml` job `/^Deno Deploy /`: Deno Deploy (Deno 2.9.6, Deno KV): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Deno Deploy, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Deno Deploy, L2: `conduit-platforms.yml` job `/^Deno Deploy /`: Deno Deploy (Deno 2.9.6, Deno KV): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Supabase Edge Functions, L0: `conduit-platforms.yml` job `/^Supabase Edge Functions /`: Supabase Edge Functions (supabase start, supabase functions serve; Postgres): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Supabase Edge Functions, L1: `conduit-platforms.yml` job `/^Supabase Edge Functions /`: Supabase Edge Functions (supabase start, supabase functions serve; Postgres): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Supabase Edge Functions, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Supabase Edge Functions, L2: `conduit-platforms.yml` job `/^Supabase Edge Functions /`: Supabase Edge Functions (supabase start, supabase functions serve; Postgres): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
 - AWS Lambda, L0: `release-checks.yml` job `/^candidate / platform / lambda /`: no main-branch run has this job
 - AWS Lambda, L1: `release-checks.yml` job `/^candidate / platform / lambda /`: no main-branch run has this job
-- AWS Lambda, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Azure Functions, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Google Cloud Functions, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Fastly Compute, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- WASI / wasi-http / Spin, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
-- Browsers, L2: `differential.yml` job `/^differential \(release\)$/`: differential (release): failure ([run](https://github.com/Millillion/lasm/actions/runs/46144706092))
+- AWS Lambda, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- AWS Lambda, L2: `conduit-platforms.yml` job `/^AWS Lambda /`: AWS Lambda container image (sam local start-api, AWS base image): failure; AWS Lambda .zip (sam local start-api, nodejs24.x): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Azure Functions, L0: `conduit-platforms.yml` job `/^Azure Functions /`: Azure Functions (func start): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Azure Functions, L1: `conduit-platforms.yml` job `/^Azure Functions /`: Azure Functions (func start): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Azure Functions, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Azure Functions, L2: `conduit-platforms.yml` job `/^Azure Functions /`: Azure Functions (func start): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Google Cloud Functions, L0: `conduit-platforms.yml` job `/^Google Cloud Functions /`: Google Cloud Functions (Functions Framework): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Google Cloud Functions, L1: `conduit-platforms.yml` job `/^Google Cloud Functions /`: Google Cloud Functions (Functions Framework): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Google Cloud Functions, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Google Cloud Functions, L2: `conduit-platforms.yml` job `/^Google Cloud Functions /`: Google Cloud Functions (Functions Framework): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Fastly Compute, L0: `release-checks.yml` job `/^fullstack / Fastly /`: no main-branch run has this job
+- Fastly Compute, L1: `release-checks.yml` job `/^fullstack / Fastly /`: no main-branch run has this job
+- Fastly Compute, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Fastly Compute, L2: `conduit-platforms.yml` job `/^Fastly Compute /`: Fastly Compute (Viceroy 0.21.1, Fastly KV): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- WASI / wasi-http / Spin, L0: `release-checks.yml` job `/^wasi / wasi$/`: no main-branch run has this job
+- WASI / wasi-http / Spin, L1: `release-checks.yml` job `/^wasi / wasi$/`: no main-branch run has this job
+- WASI / wasi-http / Spin, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- WASI / wasi-http / Spin, L2: `differential.yml` job `/^equivalence \(/`: no main-branch run has this job
+- WASI / wasi-http / Spin, L2: `conduit-platforms.yml` job `/^(wasi-http|Spin) /`: Spin 4.2.2 (wasi-http; Postgres through PostgREST): failure; wasi-http (wasmtime 49.0.4 serve; Postgres through PostgREST): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
+- Browsers, L0: `release-checks.yml` job `/^browser / build$/`: no main-branch run has this job
+- Browsers, L1: `release-checks.yml` job `/^browser / (chromium|firefox|webkit) on /`: no main-branch run has this job
+- Browsers, L1: `release-checks.yml` job `/^ui / ui$/`: no main-branch run has this job
+- Browsers, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
+- Browsers, L3: `conduit.yml` job `/^E2E on Node, (chromium|firefox|webkit)$/`: E2E on Node, chromium: failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626622))
+- Browsers, L3: `folio-nightly.yml` job `/^fuzz-(chromium|firefox|webkit)$/`: no main-branch run has this job
+- Browsers, L3: `dst-nightly.yml` job `/^ledger on headless (Chromium|Firefox|WebKit), random seeds$/`: no main-branch run has this job
 
 ### About
 
@@ -95,26 +142,26 @@ A platform has a level when CI's jobs for it, and for every level below, succeed
 
 | Tier | Workflow | What it runs | Latest run | Result |
 | --- | --- | --- | --- | --- |
-| PR | [`differential.yml`](../../.github/workflows/differential.yml) | differential regressions and seeded programs, target equivalence, stack depth | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45557213939) | passed |
-| PR | [`fuzz.yml`](../../.github/workflows/fuzz.yml) | the fuzz corpus and regressions, replayed | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45557213957) | passed |
-| PR | [`tooling.yml`](../../.github/workflows/tooling.yml) | the tooling error corpus | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45557214085) | passed |
-| PR | [`library-proofs.yml`](../../.github/workflows/library-proofs.yml) | the library's proofs | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45515672608) | passed |
-| PR | [`conduit.yml`](../../.github/workflows/conduit.yml) | Conduit: RealWorld API and E2E suites, equivalence | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45556222453) | passed |
-| PR | [`conduit-platforms.yml`](../../.github/workflows/conduit-platforms.yml) | Conduit on 15 more platforms, equivalence | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45556222449) | failed |
-| Nightly | [`ci-nightly.yml`](../../.github/workflows/ci-nightly.yml) | the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46127606954) | failed |
-| Nightly | [`nightly.yml`](../../.github/workflows/nightly.yml) | the upstream Lean suite and the ecosystem | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46163994033) | failed |
-| Nightly | [`differential.yml`](../../.github/workflows/differential.yml) | 60-minute differential campaigns, both profiles; macOS jobs | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46144706092) | failed |
-| Nightly | [`fuzz.yml`](../../.github/workflows/fuzz.yml) | boundary fuzzing campaigns | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46161693634) | failed |
-| Nightly | [`mutation.yml`](../../.github/workflows/mutation.yml) | mutation testing of every module | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46154864007) | passed |
-| Nightly | [`dst-nightly.yml`](../../.github/workflows/dst-nightly.yml) | deterministic simulation of the example apps, random seeds | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46142288058) | failed |
-| Nightly | [`bridge-verification.yml`](../../.github/workflows/bridge-verification.yml) | host bridge: model and schedule fuzzing on four platforms | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46141313605) | passed |
-| Nightly | [`tooling.yml`](../../.github/workflows/tooling.yml) | tooling metamorphic builds and fault injection | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46153210174) | passed |
-| Nightly | [`folio-nightly.yml`](../../.github/workflows/folio-nightly.yml) | Folio campaign | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46145032180) | passed |
-| Nightly | [`porter-nightly.yml`](../../.github/workflows/porter-nightly.yml) | Porter campaign | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46144156222) | passed |
-| Nightly | [`tandem-nightly.yml`](../../.github/workflows/tandem-nightly.yml) | Tandem campaign | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46153769959) | passed |
-| Nightly | [`installation-confidence.yml`](../../.github/workflows/installation-confidence.yml) | cold installation on every platform | [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46141136708) | passed |
-| Weekly | [`ci-weekly.yml`](../../.github/workflows/ci-weekly.yml) | 100-minute differential campaigns, Lasm.JS soak | [2026-11-21](https://github.com/Millillion/lasm/actions/runs/44938824519) | failed |
-| Release | [`release-checks.yml`](../../.github/workflows/release-checks.yml) | the release candidate: build, five-platform installed acceptance and every launch workflow | [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45532768265) | passed |
+| PR | [`differential.yml`](../../.github/workflows/differential.yml) | differential regressions and seeded programs, target equivalence, stack depth | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46528393959) | failed |
+| PR | [`fuzz.yml`](../../.github/workflows/fuzz.yml) | the fuzz corpus and regressions, replayed | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46528393931) | passed |
+| PR | [`tooling.yml`](../../.github/workflows/tooling.yml) | the tooling error corpus | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46528394164) | failed |
+| PR | [`library-proofs.yml`](../../.github/workflows/library-proofs.yml) | the library's proofs | [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626784) | passed |
+| PR | [`conduit.yml`](../../.github/workflows/conduit.yml) | Conduit: RealWorld API and E2E suites, equivalence | [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626622) | failed |
+| PR | [`conduit-platforms.yml`](../../.github/workflows/conduit-platforms.yml) | Conduit on 15 more platforms, equivalence | [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626837) | failed |
+| Nightly | [`ci-nightly.yml`](../../.github/workflows/ci-nightly.yml) | the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress | no run yet | — |
+| Nightly | [`nightly.yml`](../../.github/workflows/nightly.yml) | the upstream Lean suite and the ecosystem | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46504090987) | failed |
+| Nightly | [`differential.yml`](../../.github/workflows/differential.yml) | 60-minute differential campaigns, both profiles; macOS jobs | no run yet | — |
+| Nightly | [`fuzz.yml`](../../.github/workflows/fuzz.yml) | boundary fuzzing campaigns | no run yet | — |
+| Nightly | [`mutation.yml`](../../.github/workflows/mutation.yml) | mutation testing of every module | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46472686948) | passed |
+| Nightly | [`dst-nightly.yml`](../../.github/workflows/dst-nightly.yml) | deterministic simulation of the example apps, random seeds | no run yet | — |
+| Nightly | [`bridge-verification.yml`](../../.github/workflows/bridge-verification.yml) | host bridge: model and schedule fuzzing on four platforms | no run yet | — |
+| Nightly | [`tooling.yml`](../../.github/workflows/tooling.yml) | tooling metamorphic builds and fault injection | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46468625380) | failed |
+| Nightly | [`folio-nightly.yml`](../../.github/workflows/folio-nightly.yml) | Folio campaign | no run yet | — |
+| Nightly | [`porter-nightly.yml`](../../.github/workflows/porter-nightly.yml) | Porter campaign | no run yet | — |
+| Nightly | [`tandem-nightly.yml`](../../.github/workflows/tandem-nightly.yml) | Tandem campaign | [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46467390268) | passed |
+| Nightly | [`installation-confidence.yml`](../../.github/workflows/installation-confidence.yml) | cold installation on every platform | no run yet | — |
+| Weekly | [`ci-weekly.yml`](../../.github/workflows/ci-weekly.yml) | 100-minute differential campaigns, Lasm.JS soak | [2026-11-29](https://github.com/Tks2k4/lasm/actions/runs/46183650081) | failed |
+| Release | [`release-checks.yml`](../../.github/workflows/release-checks.yml) | the release candidate: build, five-platform installed acceptance and every launch workflow | no run yet | — |
 
 ### About
 
@@ -124,33 +171,33 @@ The PR tier runs on every pull request, filtered by the paths it changes, and ag
 
 ### Measured by CI
 
-Latest nightly run: [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46154864007), passed.
+Latest nightly run: [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46472686948), passed.
 
 | Module | Score | Mutants | Threshold | Result |
 | --- | ---: | ---: | ---: | --- |
-| application-output | 92.2 % | 2,155 | 92 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282619) |
-| application-sources | 85 % | 4,006 | 85 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282519) |
-| browser | 96.1 % | 1,334 | 96 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282556) |
-| build-service | 94.6 % | 464 | 94 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282511) |
-| cli | 95.8 % | 1,722 | 95 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282505) |
-| dev | 91.9 % | 1,621 | 91 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282563) |
-| downloads | 89.8 % | 2,408 | 89 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282489) |
-| edge-build | 90.1 % | 1,200 | 89 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282621) |
-| edge-glue | 97.1 % | 1,355 | 97 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282494) |
-| host-bridge | 96.6 % | 895 | 96 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282514) |
-| init | 97.7 % | 965 | 97 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282670) |
-| link-driver | 93 % | 3,288 | 93 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282506) |
-| native-files | 88.5 % | 1,805 | 88 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282674) |
-| node-host | 86 % | 3,800 | 86 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282625) |
-| node-serve | 80.6 % | 392 | 80 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282502) |
-| notices | 91.5 % | 475 | 91 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282495) |
-| project-files | 100 % | 166 | 100 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282635) |
-| serverless | 89.8 % | 845 | 88 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282580) |
-| tar | 90.6 % | 868 | 90 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282484) |
-| target-link | 91.1 % | 2,184 | 91 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282535) |
-| toolchains | 89.3 % | 1,676 | 89 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282497) |
-| ui-dom | 94.1 % | 749 | 93 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282565) |
-| wasi-build | 95.7 % | 937 | 95 % | [passed](https://github.com/Millillion/lasm/actions/runs/46154864007/job/141009282620) |
+| application-output | 92.2 % | 2,155 | 92 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699684) |
+| application-sources | 85 % | 4,006 | 85 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699513) |
+| browser | 96.1 % | 1,334 | 96 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699483) |
+| build-service | 94.6 % | 464 | 94 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699646) |
+| cli | 95.8 % | 1,722 | 95 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699751) |
+| dev | 92 % | 1,621 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699760) |
+| downloads | 89.7 % | 2,408 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699560) |
+| edge-build | 90.1 % | 1,200 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699627) |
+| edge-glue | 97.1 % | 1,355 | 97 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699410) |
+| host-bridge | 96.6 % | 895 | 96 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699414) |
+| init | 97.7 % | 965 | 97 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699761) |
+| link-driver | 93 % | 3,288 | 93 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699494) |
+| native-files | 88.6 % | 1,804 | 88 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699775) |
+| node-host | 86 % | 3,801 | 86 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699533) |
+| node-serve | 80.6 % | 392 | 80 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699593) |
+| notices | 91.5 % | 475 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699527) |
+| project-files | 100 % | 166 | 100 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699802) |
+| serverless | 89.8 % | 845 | 88 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699523) |
+| tar | 90.7 % | 871 | 90 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699655) |
+| target-link | 91.2 % | 2,184 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699742) |
+| toolchains | 89.3 % | 1,676 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699545) |
+| ui-dom | 94.1 % | 749 | 93 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038699877) |
+| wasi-build | 95.7 % | 937 | 95 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/46472686948/job/142038700165) |
 
 ### About
 
@@ -206,20 +253,7 @@ A proposition is a property stated in plain English and in Lean, proved for ever
 
 ### Measured by CI
 
-Latest scheduled campaign: [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46161693634), failed.
-
-| Target | Seconds | Runs | Seed | Result |
-| --- | ---: | ---: | --- | --- |
-| lean-js-wire | 3,600 | 141,549,169 | 1064537047 | [passed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233691) |
-| edge-request | 600 | 71,359 | 1064537047 | [passed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233735) |
-| serverless-http | 3,600 | 1,446,705 | 1064537047 | [passed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233742) |
-| ui-patch | 3,600 | — | 1064537047 | [failed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233750) |
-| project-files | 600 | 15,533 | 1064537047 | [failed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233762) |
-| dev-proxy | 600 | 275,569 | 1064537047 | [passed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233785) |
-| cli-arguments | 3,600 | 5,738,568 | 1064537047 | [passed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233786) |
-| ui-decode | 3,600 | 539,113 | 1064537047 | [failed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233799) |
-| tar | 3,600 | 68,671 | 1064537047 | [failed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233804) |
-| lasm-js-wire | 3,600 | 806,438 | 1064537047 | [passed](https://github.com/Millillion/lasm/actions/runs/46161693634/job/141030233875) |
+No scheduled fuzzing campaign on `main` yet. Until there is one, the corpus and the regressions are replayed on every merge (see the CI tiers above).
 
 ### About
 
@@ -242,17 +276,7 @@ Details: [Fuzzing at the boundaries](../../docs/TESTING.md#fuzzing-at-the-bounda
 
 ### Measured by CI
 
-Latest night: [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46142288058), failed.
-
-| App | Seeds | Failing | Result |
-| --- | ---: | ---: | --- |
-| ledger on headless Firefox | 425 | 0 | [passed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970686999) |
-| ledger on headless WebKit | — | — | [failed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970687000) |
-| tandem | 610 | 0 | [passed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970687002) |
-| porter | 9,273 | 0 | [passed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970687007) |
-| ledger | 12,507 | 0 | [passed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970687008) |
-| ledger on headless Chromium | 513 | 0 | [passed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970687031) |
-| ledger on Cloudflare Workers (wrangler dev) | 642 | 0 | [passed](https://github.com/Millillion/lasm/actions/runs/46142288058/job/140970687044) |
+No nightly simulation run on `main` yet. Until there is one, each app's pull-request workflow runs 30 fixed seeds.
 
 ### About
 
@@ -262,12 +286,7 @@ Each night, for Tandem, Ledger, Porter, the simulation runs the real app against
 
 ### Measured by CI
 
-Latest nightly campaign: [2026-11-28](https://github.com/Millillion/lasm/actions/runs/46144706092), failed.
-
-| Job | Programs | Cases | Divergences | Coverage features (new) | Result |
-| --- | ---: | ---: | ---: | --- | --- |
-| differential (dev) | — | — | — | — | [failed](https://github.com/Millillion/lasm/actions/runs/46144706092/job/140978547669) |
-| differential (release) | — | — | — | — | [failed](https://github.com/Millillion/lasm/actions/runs/46144706092/job/140978547673) |
+No scheduled differential campaign on `main` yet.
 
 ### About
 
@@ -277,35 +296,31 @@ Generated Lean programs are compiled by Lasm and by Lean's own native compiler, 
 
 ### Measured by CI
 
-The fetch app on every server target, latest merge: [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45557213939).
+The fetch app on every server target, latest merge: [2026-11-30](https://github.com/Tks2k4/lasm/actions/runs/46528393959).
 
-| Job | Result |
-| --- | --- |
-| equivalence (fetch-template) | [passed](https://github.com/Millillion/lasm/actions/runs/45557213939/job/139015184074) |
-
-Conduit's RealWorld traffic compared with Node's, latest merge: [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45556222453) and [2026-11-25](https://github.com/Millillion/lasm/actions/runs/45556222449).
+Conduit's RealWorld traffic compared with Node's, latest merge: [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626622) and [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626837).
 
 | Platform | Result |
 | --- | --- |
-| Cloudflare Workers (wrangler dev, local D1) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222453/job/139008802112) |
-| Bun (bun:sqlite) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222453/job/139008802115) |
-| Node 26.13.1 | [passed](https://github.com/Millillion/lasm/actions/runs/45556222453/job/139008802146) |
-| Node 24 | [passed](https://github.com/Millillion/lasm/actions/runs/45556222453/job/139008802324) |
-| AWS Lambda .zip (sam local start-api, nodejs24.x) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008801945) |
-| Azure Functions (func start) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802193) |
-| Vercel Functions (vercel build offline, Vercel's Node launcher) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802208) |
-| Netlify Functions (netlify build offline; Netlify's bootstrap in the Lambda Node 24 image) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802214) |
-| Spin 4.2.2 (wasi-http; Postgres through PostgREST) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802216) |
-| AWS Lambda container image (sam local start-api, AWS base image) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802252) |
-| Deno 2.9.6 (node:sqlite) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802256) |
-| Netlify Edge (netlify build offline; Deno with Netlify Blobs' local server) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802262) |
-| Docker (node:24-bookworm-slim, read-only, 512 MB) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802281) |
-| Google Cloud Functions (Functions Framework) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802305) |
-| Fastly Compute (Viceroy 0.21.1, Fastly KV) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802327) |
-| Deno Deploy (Deno 2.9.6, Deno KV) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802409) |
-| wasi-http (wasmtime 49.0.4 serve; Postgres through PostgREST) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802413) |
-| Vercel Edge (vercel build offline, edge-runtime) | [passed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802430) |
-| Supabase Edge Functions (supabase start, supabase functions serve; Postgres) | [failed](https://github.com/Millillion/lasm/actions/runs/45556222449/job/139008802470) |
+| Cloudflare Workers (wrangler dev, local D1) | [passed](https://github.com/Tks2k4/lasm/actions/runs/46137626622/job/140956379197) |
+| Bun (bun:sqlite) | [passed](https://github.com/Tks2k4/lasm/actions/runs/46137626622/job/140956379271) |
+| Node 26.13.1 | [passed](https://github.com/Tks2k4/lasm/actions/runs/46137626622/job/140956379304) |
+| Node 24 | [passed](https://github.com/Tks2k4/lasm/actions/runs/46137626622/job/140956379313) |
+| AWS Lambda container image (sam local start-api, AWS base image) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380039) |
+| AWS Lambda .zip (sam local start-api, nodejs24.x) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380161) |
+| Supabase Edge Functions (supabase start, supabase functions serve; Postgres) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380172) |
+| Spin 4.2.2 (wasi-http; Postgres through PostgREST) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380194) |
+| Netlify Edge (netlify build offline; Deno with Netlify Blobs' local server) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380216) |
+| Deno Deploy (Deno 2.9.6, Deno KV) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380219) |
+| Netlify Functions (netlify build offline; Netlify's bootstrap in the Lambda Node 24 image) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380223) |
+| Fastly Compute (Viceroy 0.21.1, Fastly KV) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380226) |
+| Deno 2.9.6 (node:sqlite) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380229) |
+| Vercel Functions (vercel build offline, Vercel's Node launcher) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380243) |
+| Google Cloud Functions (Functions Framework) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380253) |
+| Docker (node:24-bookworm-slim, read-only, 512 MB) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380276) |
+| wasi-http (wasmtime 49.0.4 serve; Postgres through PostgREST) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380285) |
+| Azure Functions (func start) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380346) |
+| Vercel Edge (vercel build offline, edge-runtime) | [failed](https://github.com/Tks2k4/lasm/actions/runs/46137626837/job/140956380371) |
 
 ### About
 
