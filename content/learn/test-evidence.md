@@ -11,7 +11,7 @@ sources:
 aiGenerated: true
 ---
 
-> **Generated** by [`scripts/evidence/page.mjs`](../../scripts/evidence/page.mjs) at **2026-12-24 17:25:40 UTC** from commit `9b8ccbdb0a`, and regenerated Monday to Saturday by [`evidence-page.yml`](../../.github/workflows/evidence-page.yml). Do not edit it by hand. The same facts, machine-readable: [`test-evidence.json`](../../docs/evidence/test-evidence.json).
+> **Generated** by [`scripts/evidence/page.mjs`](../../scripts/evidence/page.mjs) at **2026-12-25 17:22:26 UTC** from commit `df95d92a92`, and regenerated Monday to Saturday by [`evidence-page.yml`](../../.github/workflows/evidence-page.yml). Do not edit it by hand. The same facts, machine-readable: [`test-evidence.json`](../../docs/evidence/test-evidence.json).
 
 This page collects the evidence behind Lasm in one place. Each section has two parts:
 
@@ -29,8 +29,8 @@ How each layer works, and what it cannot catch, is in [How Lasm is tested](../..
 | 1 | Platforms | **not met** | 0 of 13 platforms at L3 (not: Node.js 24+ at no level, Bun / Deno at no level, Cloudflare Workers at no level, Vercel Functions / Vercel Edge at no level, Netlify Functions / Netlify Edge at no level, Deno Deploy at no level, Supabase Edge Functions at no level, AWS Lambda at no level, Azure Functions at no level, Google Cloud Functions at no level, Fastly Compute at no level, WASI / wasi-http / Spin at no level, Browsers at no level) |
 | 2 | Mutation | **met** | 23 of 23 modules passed at 80 % or more in the latest nightly run (lowest 80.6 %) |
 | 3 | Coverage | **not measured** | no unit-suite coverage in the latest nightly run |
-| 4 | Campaigns | **observed** | 0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-24: differential.yml failure; fuzz.yml failure |
-| 5 | Flakes | **met** | no test is quarantined, and none was since 2026-12-10 (test/quarantine.json's git history) |
+| 4 | Campaigns | **observed** | 0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-25: differential.yml failure; fuzz.yml failure |
+| 5 | Flakes | **met** | no test is quarantined, and none was since 2026-12-11 (test/quarantine.json's git history) |
 | 6 | Apps | **not met** | 32 of 50 claimed platforms of 5 apps pass the app's outside oracle in CI (not: conduit on Node 24 and 26; conduit on Bun 1.4.4; conduit on Deno 2.9.6; conduit on Docker; conduit on AWS Lambda (.zip, `nodejs24.x`); conduit on AWS Lambda (container image); conduit on Vercel Functions; conduit on Netlify Functions; conduit on Azure Functions; conduit on Google Cloud Functions; conduit on Cloudflare Workers; conduit on Vercel Edge; conduit on Netlify Edge; conduit on Deno Deploy; conduit on Supabase Edge Functions; conduit on Fastly Compute; conduit on wasi-http: wasmtime; conduit on wasi-http: Spin) |
 | 7 | Propositions | **not met** | the lint is green; 9 of 10 fuzz oracles and 44 of 44 properties name a proposition; 28 candidates, 242 proved propositions |
 | 8 | Differential fuzzing | **met** | model differentials in CI: `serverless-http`, `ui-decode`, `lasm-js-wire`, `project-files`; generated feature programs: yes; coverage feedback for generated programs: in the repository, no guided nightly campaign read yet; generated: `Thunk`, `ST`, `FloatArray`, structures with many fields |
@@ -70,7 +70,7 @@ What keeps each platform from its next level:
 - Node.js 24+, L3: `folio-nightly.yml` job `/^fuzz$/`: no main-branch run has this job
 - Node.js 24+, L3: `porter-nightly.yml` job `/^40 minutes of fuzzing$/`: no main-branch run has this job
 - Bun / Deno, L0: `release-checks.yml` job `/^edge / Bun and Deno /`: no main-branch run has this job
-- Bun / Deno, L1: `bun-deno-published.yml` job `/^Published packages with Bun and Deno /`: Published packages with Bun and Deno darwin-arm64: cancelled; Published packages with Bun and Deno darwin-x64: cancelled ([run](https://github.com/Tks2k4/lasm/actions/runs/51625186167))
+- Bun / Deno, L1: `bun-deno-published.yml` job `/^Published packages with Bun and Deno /`: Published packages with Bun and Deno darwin-arm64: cancelled; Published packages with Bun and Deno darwin-x64: cancelled ([run](https://github.com/Tks2k4/lasm/actions/runs/51815542761))
 - Bun / Deno, L2: `differential.yml` job `/^differential \(release\)$/`: no main-branch run has this job
 - Bun / Deno, L2: `differential.yml` job `/^equivalence \(/`: no main-branch run has this job
 - Bun / Deno, L2: `conduit-platforms.yml` job `/^Deno 2\./`: Deno 2.9.6 (node:sqlite): failure ([run](https://github.com/Tks2k4/lasm/actions/runs/46137626837))
@@ -146,18 +146,18 @@ A platform has a level when CI's jobs for it, and for every level below, succeed
 | PR | [`library-proofs.yml`](../../.github/workflows/library-proofs.yml) | the library's proofs | [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626784) | passed |
 | PR | [`conduit.yml`](../../.github/workflows/conduit.yml) | Conduit: RealWorld API and E2E suites, equivalence | [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626622) | failed |
 | PR | [`conduit-platforms.yml`](../../.github/workflows/conduit-platforms.yml) | Conduit on 15 more platforms, equivalence | [2026-11-28](https://github.com/Tks2k4/lasm/actions/runs/46137626837) | failed |
-| Nightly | [`ci-nightly.yml`](../../.github/workflows/ci-nightly.yml) | the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51534578537) | failed |
-| Nightly | [`nightly.yml`](../../.github/workflows/nightly.yml) | the upstream Lean suite and the ecosystem | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51608641438) | failed |
-| Nightly | [`differential.yml`](../../.github/workflows/differential.yml) | 60-minute differential campaigns, both profiles; macOS jobs | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51570171008) | failed |
-| Nightly | [`fuzz.yml`](../../.github/workflows/fuzz.yml) | boundary fuzzing campaigns | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51551368991) | failed |
-| Nightly | [`mutation.yml`](../../.github/workflows/mutation.yml) | mutation testing of every module | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51587800457) | passed |
-| Nightly | [`dst-nightly.yml`](../../.github/workflows/dst-nightly.yml) | deterministic simulation of the example apps, random seeds | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51568361156) | passed |
-| Nightly | [`bridge-verification.yml`](../../.github/workflows/bridge-verification.yml) | host bridge: model and schedule fuzzing on four platforms | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51563778096) | failed |
-| Nightly | [`tooling.yml`](../../.github/workflows/tooling.yml) | tooling metamorphic builds and fault injection | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51585928172) | failed |
-| Nightly | [`folio-nightly.yml`](../../.github/workflows/folio-nightly.yml) | Folio campaign | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51570552273) | passed |
-| Nightly | [`porter-nightly.yml`](../../.github/workflows/porter-nightly.yml) | Porter campaign | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51569991249) | passed |
-| Nightly | [`tandem-nightly.yml`](../../.github/workflows/tandem-nightly.yml) | Tandem campaign | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51584798883) | passed |
-| Nightly | [`installation-confidence.yml`](../../.github/workflows/installation-confidence.yml) | cold installation on every platform | [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51567306244) | failed |
+| Nightly | [`ci-nightly.yml`](../../.github/workflows/ci-nightly.yml) | the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51748438174) | failed |
+| Nightly | [`nightly.yml`](../../.github/workflows/nightly.yml) | the upstream Lean suite and the ecosystem | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51802003492) | failed |
+| Nightly | [`differential.yml`](../../.github/workflows/differential.yml) | 60-minute differential campaigns, both profiles; macOS jobs | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51775124456) | failed |
+| Nightly | [`fuzz.yml`](../../.github/workflows/fuzz.yml) | boundary fuzzing campaigns | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51761433058) | failed |
+| Nightly | [`mutation.yml`](../../.github/workflows/mutation.yml) | mutation testing of every module | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51785776042) | passed |
+| Nightly | [`dst-nightly.yml`](../../.github/workflows/dst-nightly.yml) | deterministic simulation of the example apps, random seeds | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51773551819) | passed |
+| Nightly | [`bridge-verification.yml`](../../.github/workflows/bridge-verification.yml) | host bridge: model and schedule fuzzing on four platforms | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51770290013) | failed |
+| Nightly | [`tooling.yml`](../../.github/workflows/tooling.yml) | tooling metamorphic builds and fault injection | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51784023377) | failed |
+| Nightly | [`folio-nightly.yml`](../../.github/workflows/folio-nightly.yml) | Folio campaign | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51775628995) | passed |
+| Nightly | [`porter-nightly.yml`](../../.github/workflows/porter-nightly.yml) | Porter campaign | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51774950272) | passed |
+| Nightly | [`tandem-nightly.yml`](../../.github/workflows/tandem-nightly.yml) | Tandem campaign | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51783132045) | passed |
+| Nightly | [`installation-confidence.yml`](../../.github/workflows/installation-confidence.yml) | cold installation on every platform | [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51772772912) | failed |
 | Weekly | [`ci-weekly.yml`](../../.github/workflows/ci-weekly.yml) | 100-minute differential campaigns, Lasm.JS soak | [2026-12-19](https://github.com/Tks2k4/lasm/actions/runs/50513960615) | failed |
 | Release | [`release-checks.yml`](../../.github/workflows/release-checks.yml) | the release candidate: build, five-platform installed acceptance and every launch workflow | no run yet | — |
 
@@ -169,33 +169,33 @@ The PR tier runs on every pull request, filtered by the paths it changes, and ag
 
 ### Measured by CI
 
-Latest nightly run: [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51587800457), passed.
+Latest nightly run: [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51785776042), passed.
 
 | Module | Score | Mutants | Threshold | Result |
 | --- | ---: | ---: | ---: | --- |
-| application-output | 92.2 % | 2,155 | 92 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573810) |
-| application-sources | 85 % | 4,006 | 85 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573943) |
-| browser | 96.1 % | 1,334 | 96 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573914) |
-| build-service | 94.3 % | 464 | 94 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573750) |
-| cli | 95.8 % | 1,722 | 95 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573951) |
-| dev | 91.9 % | 1,621 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573857) |
-| downloads | 89.8 % | 2,408 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573806) |
-| edge-build | 90.1 % | 1,200 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573847) |
-| edge-glue | 97.1 % | 1,355 | 97 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573796) |
-| host-bridge | 96.6 % | 895 | 96 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573866) |
-| init | 97.7 % | 965 | 97 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573880) |
-| link-driver | 93 % | 3,288 | 93 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573885) |
-| native-files | 88.6 % | 1,804 | 88 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573864) |
-| node-host | 86 % | 3,801 | 86 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573924) |
-| node-serve | 80.6 % | 392 | 80 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573876) |
-| notices | 91.5 % | 475 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573782) |
-| project-files | 100 % | 166 | 100 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573935) |
-| serverless | 89.8 % | 845 | 88 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573988) |
-| tar | 90.6 % | 869 | 90 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573841) |
-| target-link | 91.1 % | 2,184 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573735) |
-| toolchains | 89.3 % | 1,676 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573785) |
-| ui-dom | 94.1 % | 749 | 93 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573744) |
-| wasi-build | 95.7 % | 937 | 95 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573956) |
+| application-output | 92.2 % | 2,155 | 92 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613959) |
+| application-sources | 85 % | 4,006 | 85 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613993) |
+| browser | 96.1 % | 1,334 | 96 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613979) |
+| build-service | 94.3 % | 464 | 94 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613799) |
+| cli | 95.8 % | 1,722 | 95 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613886) |
+| dev | 92 % | 1,621 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613909) |
+| downloads | 89.8 % | 2,408 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613860) |
+| edge-build | 90.1 % | 1,200 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614021) |
+| edge-glue | 97.1 % | 1,355 | 97 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613774) |
+| host-bridge | 96.6 % | 895 | 96 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613859) |
+| init | 97.7 % | 965 | 97 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613946) |
+| link-driver | 93 % | 3,288 | 93 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613839) |
+| native-files | 88.5 % | 1,804 | 88 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614000) |
+| node-host | 86 % | 3,801 | 86 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614027) |
+| node-serve | 80.6 % | 392 | 80 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613854) |
+| notices | 91.5 % | 475 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613855) |
+| project-files | 100 % | 166 | 100 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614053) |
+| serverless | 89.8 % | 845 | 88 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613833) |
+| tar | 90.7 % | 871 | 90 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613841) |
+| target-link | 91.1 % | 2,184 | 91 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613871) |
+| toolchains | 89.3 % | 1,676 | 89 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613858) |
+| ui-dom | 94.1 % | 749 | 93 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613865) |
+| wasi-build | 95.7 % | 937 | 95 % | [passed](https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613992) |
 
 ### About
 
@@ -251,20 +251,20 @@ A proposition is a property stated in plain English and in Lean, proved for ever
 
 ### Measured by CI
 
-Latest scheduled campaign: [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51551368991), failed.
+Latest scheduled campaign: [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51761433058), failed.
 
 | Target | Seconds | Runs | Seed | Result |
 | --- | ---: | ---: | --- | --- |
-| ui-decode | 600 | 418,734 | 11761463 | [failed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036008) |
-| lasm-js-wire | 600 | 158,241 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036047) |
-| dev-proxy | 600 | 269,331 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036060) |
-| cli-arguments | 600 | 971,541 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036071) |
-| ui-patch | 600 | 292,836 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036081) |
-| lean-js-wire | 600 | 11,549,057 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036084) |
-| project-files | 600 | 7,053 | 11761463 | [failed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036115) |
-| tar | 600 | 108,294 | 11761463 | [failed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036149) |
-| serverless-http | 600 | 230,011 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036154) |
-| edge-request | 600 | 50,524 | 11761463 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036265) |
+| lasm-js-wire | 600 | 273,924 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378441) |
+| cli-arguments | 600 | 753,924 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378446) |
+| tar | 600 | 516,072 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378460) |
+| lean-js-wire | 600 | 36,931,751 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378462) |
+| dev-proxy | 600 | 349,890 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378466) |
+| ui-patch | 600 | 245,184 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378490) |
+| serverless-http | 600 | 201,502 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378508) |
+| project-files | 600 | 19,224 | 221825530 | [failed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378555) |
+| ui-decode | 600 | 326,435 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378583) |
+| edge-request | 600 | 71,469 | 221825530 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378743) |
 
 ### About
 
@@ -287,17 +287,17 @@ Details: [Fuzzing at the boundaries](../../docs/TESTING.md#fuzzing-at-the-bounda
 
 ### Measured by CI
 
-Latest night: [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51568361156), passed.
+Latest night: [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51773551819), passed.
 
 | App | Seeds | Failing | Result |
 | --- | ---: | ---: | --- |
-| porter | 6,808 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660061) |
-| tandem | 712 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660112) |
-| ledger on headless Firefox | 317 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660140) |
-| ledger | 17,895 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660149) |
-| ledger on Cloudflare Workers (wrangler dev) | 656 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660162) |
-| ledger on headless Chromium | 491 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660205) |
-| ledger on headless WebKit | 468 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660251) |
+| porter | 9,278 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448474) |
+| ledger | 12,520 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448483) |
+| tandem | 686 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448513) |
+| ledger on headless WebKit | 474 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448519) |
+| ledger on headless Chromium | 506 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448552) |
+| ledger on headless Firefox | 329 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448563) |
+| ledger on Cloudflare Workers (wrangler dev) | 662 | 0 | [passed](https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448602) |
 
 ### About
 
@@ -307,7 +307,7 @@ Each night, for Tandem, Ledger, Porter, the simulation runs the real app against
 
 ### Measured by CI
 
-Latest nightly campaign: [2026-12-24](https://github.com/Tks2k4/lasm/actions/runs/51570171008), failed.
+Latest nightly campaign: [2026-12-25](https://github.com/Tks2k4/lasm/actions/runs/51775124456), failed.
 
 | Job | Programs | Cases | Divergences | Coverage features (new) | Result |
 | --- | ---: | ---: | ---: | --- | --- |

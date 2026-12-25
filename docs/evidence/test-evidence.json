@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "about": "Lasm test evidence (scripts/evidence/page.mjs). \"ci\" holds what CI measured, read from the GitHub API at generatedAt; \"repository\" holds what is recorded in the repository and checked by CI on every change. Rendered as content/learn/test-evidence.md.",
-  "generatedAt": "2026-12-24T17:25:40.993Z",
+  "generatedAt": "2026-12-25T17:22:26.062Z",
   "repository": "Tks2k4/lasm",
-  "commit": "9b8ccbdb0aa8c26c5d93c32f19d7add982c293a4",
+  "commit": "df95d92a92bc63c9fdbb2c455c894ea5573e4c2a",
   "repository_facts": {
     "platformLevels": {
       "L0": "It builds",
@@ -303,7 +303,7 @@
     "quarantine": [],
     "quarantineHistory": {
       "days": 14,
-      "since": "2026-12-10",
+      "since": "2026-12-11",
       "commits": 0,
       "entries": []
     },
@@ -436,7 +436,7 @@
             "workflow": "bun-deno-published.yml",
             "job": "^Published packages with Bun and Deno ",
             "why": "Published packages with Bun and Deno darwin-arm64: cancelled; Published packages with Bun and Deno darwin-x64: cancelled",
-            "run": "https://github.com/Tks2k4/lasm/actions/runs/51625186167"
+            "run": "https://github.com/Tks2k4/lasm/actions/runs/51815542761"
           },
           {
             "level": "L2",
@@ -1039,11 +1039,11 @@
         "workflow": "ci-nightly.yml",
         "what": "the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress",
         "run": {
-          "id": 51534578537,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51534578537",
+          "id": 51748438174,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51748438174",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T07:21:04Z",
+          "date": "2026-12-25T07:37:47Z",
           "conclusion": "failure"
         }
       },
@@ -1052,11 +1052,11 @@
         "workflow": "nightly.yml",
         "what": "the upstream Lean suite and the ecosystem",
         "run": {
-          "id": 51608641438,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51608641438",
+          "id": 51802003492,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51802003492",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T15:07:19Z",
+          "date": "2026-12-25T15:03:08Z",
           "conclusion": "failure"
         }
       },
@@ -1065,11 +1065,11 @@
         "workflow": "differential.yml",
         "what": "60-minute differential campaigns, both profiles; macOS jobs",
         "run": {
-          "id": 51570171008,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51570171008",
+          "id": 51775124456,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51775124456",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T10:56:16Z",
+          "date": "2026-12-25T11:06:21Z",
           "conclusion": "failure"
         }
       },
@@ -1078,11 +1078,11 @@
         "workflow": "fuzz.yml",
         "what": "boundary fuzzing campaigns",
         "run": {
-          "id": 51551368991,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991",
+          "id": 51761433058,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T09:36:01Z",
+          "date": "2026-12-25T09:50:07Z",
           "conclusion": "failure"
         }
       },
@@ -1091,11 +1091,11 @@
         "workflow": "mutation.yml",
         "what": "mutation testing of every module",
         "run": {
-          "id": 51587800457,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457",
+          "id": 51785776042,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T13:40:32Z",
+          "date": "2026-12-25T13:30:37Z",
           "conclusion": "success"
         }
       },
@@ -1104,11 +1104,11 @@
         "workflow": "dst-nightly.yml",
         "what": "deterministic simulation of the example apps, random seeds",
         "run": {
-          "id": 51568361156,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156",
+          "id": 51773551819,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T11:16:41Z",
+          "date": "2026-12-25T11:24:59Z",
           "conclusion": "success"
         }
       },
@@ -1117,11 +1117,11 @@
         "workflow": "bridge-verification.yml",
         "what": "host bridge: model and schedule fuzzing on four platforms",
         "run": {
-          "id": 51563778096,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51563778096",
+          "id": 51770290013,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51770290013",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T10:17:59Z",
+          "date": "2026-12-25T10:27:41Z",
           "conclusion": "failure"
         }
       },
@@ -1130,11 +1130,11 @@
         "workflow": "tooling.yml",
         "what": "tooling metamorphic builds and fault injection",
         "run": {
-          "id": 51585928172,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51585928172",
+          "id": 51784023377,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51784023377",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T12:34:13Z",
+          "date": "2026-12-25T12:20:08Z",
           "conclusion": "failure"
         }
       },
@@ -1143,11 +1143,11 @@
         "workflow": "folio-nightly.yml",
         "what": "Folio campaign",
         "run": {
-          "id": 51570552273,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51570552273",
+          "id": 51775628995,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51775628995",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T10:59:06Z",
+          "date": "2026-12-25T11:10:46Z",
           "conclusion": "success"
         }
       },
@@ -1156,11 +1156,11 @@
         "workflow": "porter-nightly.yml",
         "what": "Porter campaign",
         "run": {
-          "id": 51569991249,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51569991249",
+          "id": 51774950272,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51774950272",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T10:55:29Z",
+          "date": "2026-12-25T11:05:22Z",
           "conclusion": "success"
         }
       },
@@ -1169,11 +1169,11 @@
         "workflow": "tandem-nightly.yml",
         "what": "Tandem campaign",
         "run": {
-          "id": 51584798883,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51584798883",
+          "id": 51783132045,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51783132045",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T12:27:47Z",
+          "date": "2026-12-25T12:13:02Z",
           "conclusion": "success"
         }
       },
@@ -1182,11 +1182,11 @@
         "workflow": "installation-confidence.yml",
         "what": "cold installation on every platform",
         "run": {
-          "id": 51567306244,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51567306244",
+          "id": 51772772912,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51772772912",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-24T10:53:44Z",
+          "date": "2026-12-25T11:03:10Z",
           "conclusion": "failure"
         }
       },
@@ -1212,45 +1212,72 @@
     ],
     "mutation": {
       "run": {
-        "id": 51587800457,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457",
+        "id": 51785776042,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-24T13:40:32Z",
+        "date": "2026-12-25T13:30:37Z",
         "conclusion": "success"
       },
       "modules": [
         {
-          "name": "module (target-link)",
+          "name": "module (edge-glue)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573735",
-          "module": "target-link",
-          "score": 91.1,
-          "mutants": 2184,
-          "threshold": 91
-        },
-        {
-          "name": "module (ui-dom)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573744",
-          "module": "ui-dom",
-          "score": 94.1,
-          "mutants": 749,
-          "threshold": 93
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613774",
+          "module": "edge-glue",
+          "score": 97.1,
+          "mutants": 1355,
+          "threshold": 97
         },
         {
           "name": "module (build-service)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573750",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613799",
           "module": "build-service",
           "score": 94.3,
           "mutants": 464,
           "threshold": 94
         },
         {
+          "name": "module (serverless)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613833",
+          "module": "serverless",
+          "score": 89.8,
+          "mutants": 845,
+          "threshold": 88
+        },
+        {
+          "name": "module (link-driver)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613839",
+          "module": "link-driver",
+          "score": 93,
+          "mutants": 3288,
+          "threshold": 93
+        },
+        {
+          "name": "module (tar)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613841",
+          "module": "tar",
+          "score": 90.7,
+          "mutants": 871,
+          "threshold": 90
+        },
+        {
+          "name": "module (node-serve)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613854",
+          "module": "node-serve",
+          "score": 80.6,
+          "mutants": 392,
+          "threshold": 80
+        },
+        {
           "name": "module (notices)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573782",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613855",
           "module": "notices",
           "score": 91.5,
           "mutants": 475,
@@ -1259,124 +1286,133 @@
         {
           "name": "module (toolchains)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573785",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613858",
           "module": "toolchains",
           "score": 89.3,
           "mutants": 1676,
           "threshold": 89
         },
         {
-          "name": "module (edge-glue)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573796",
-          "module": "edge-glue",
-          "score": 97.1,
-          "mutants": 1355,
-          "threshold": 97
-        },
-        {
-          "name": "module (downloads)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573806",
-          "module": "downloads",
-          "score": 89.8,
-          "mutants": 2408,
-          "threshold": 89
-        },
-        {
-          "name": "module (application-output)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573810",
-          "module": "application-output",
-          "score": 92.2,
-          "mutants": 2155,
-          "threshold": 92
-        },
-        {
-          "name": "module (tar)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573841",
-          "module": "tar",
-          "score": 90.6,
-          "mutants": 869,
-          "threshold": 90
-        },
-        {
-          "name": "module (edge-build)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573847",
-          "module": "edge-build",
-          "score": 90.1,
-          "mutants": 1200,
-          "threshold": 89
-        },
-        {
-          "name": "module (dev)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573857",
-          "module": "dev",
-          "score": 91.9,
-          "mutants": 1621,
-          "threshold": 91
-        },
-        {
-          "name": "module (native-files)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573864",
-          "module": "native-files",
-          "score": 88.6,
-          "mutants": 1804,
-          "threshold": 88
-        },
-        {
           "name": "module (host-bridge)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573866",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613859",
           "module": "host-bridge",
           "score": 96.6,
           "mutants": 895,
           "threshold": 96
         },
         {
-          "name": "module (node-serve)",
+          "name": "module (downloads)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573876",
-          "module": "node-serve",
-          "score": 80.6,
-          "mutants": 392,
-          "threshold": 80
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613860",
+          "module": "downloads",
+          "score": 89.8,
+          "mutants": 2408,
+          "threshold": 89
+        },
+        {
+          "name": "module (ui-dom)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613865",
+          "module": "ui-dom",
+          "score": 94.1,
+          "mutants": 749,
+          "threshold": 93
+        },
+        {
+          "name": "module (target-link)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613871",
+          "module": "target-link",
+          "score": 91.1,
+          "mutants": 2184,
+          "threshold": 91
+        },
+        {
+          "name": "module (cli)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613886",
+          "module": "cli",
+          "score": 95.8,
+          "mutants": 1722,
+          "threshold": 95
+        },
+        {
+          "name": "module (dev)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613909",
+          "module": "dev",
+          "score": 92,
+          "mutants": 1621,
+          "threshold": 91
         },
         {
           "name": "module (init)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573880",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613946",
           "module": "init",
           "score": 97.7,
           "mutants": 965,
           "threshold": 97
         },
         {
-          "name": "module (link-driver)",
+          "name": "module (application-output)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573885",
-          "module": "link-driver",
-          "score": 93,
-          "mutants": 3288,
-          "threshold": 93
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613959",
+          "module": "application-output",
+          "score": 92.2,
+          "mutants": 2155,
+          "threshold": 92
         },
         {
           "name": "module (browser)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573914",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613979",
           "module": "browser",
           "score": 96.1,
           "mutants": 1334,
           "threshold": 96
         },
         {
+          "name": "module (wasi-build)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613992",
+          "module": "wasi-build",
+          "score": 95.7,
+          "mutants": 937,
+          "threshold": 95
+        },
+        {
+          "name": "module (application-sources)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095613993",
+          "module": "application-sources",
+          "score": 85,
+          "mutants": 4006,
+          "threshold": 85
+        },
+        {
+          "name": "module (native-files)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614000",
+          "module": "native-files",
+          "score": 88.5,
+          "mutants": 1804,
+          "threshold": 88
+        },
+        {
+          "name": "module (edge-build)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614021",
+          "module": "edge-build",
+          "score": 90.1,
+          "mutants": 1200,
+          "threshold": 89
+        },
+        {
           "name": "module (node-host)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573924",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614027",
           "module": "node-host",
           "score": 86,
           "mutants": 3801,
@@ -1385,274 +1421,238 @@
         {
           "name": "module (project-files)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573935",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51785776042/job/160095614053",
           "module": "project-files",
           "score": 100,
           "mutants": 166,
           "threshold": 100
-        },
-        {
-          "name": "module (application-sources)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573943",
-          "module": "application-sources",
-          "score": 85,
-          "mutants": 4006,
-          "threshold": 85
-        },
-        {
-          "name": "module (cli)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573951",
-          "module": "cli",
-          "score": 95.8,
-          "mutants": 1722,
-          "threshold": 95
-        },
-        {
-          "name": "module (wasi-build)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573956",
-          "module": "wasi-build",
-          "score": 95.7,
-          "mutants": 937,
-          "threshold": 95
-        },
-        {
-          "name": "module (serverless)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51587800457/job/159445573988",
-          "module": "serverless",
-          "score": 89.8,
-          "mutants": 845,
-          "threshold": 88
         }
       ]
     },
     "fuzz": {
       "run": {
-        "id": 51551368991,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991",
+        "id": 51761433058,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-24T09:36:01Z",
+        "date": "2026-12-25T09:50:07Z",
         "conclusion": "failure"
       },
       "targets": [
         {
-          "name": "Fuzz ui-decode",
-          "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036008",
-          "seconds": 600,
-          "seed": 11761463,
-          "runs": 418734,
-          "ok": false
-        },
-        {
           "name": "Fuzz lasm-js-wire",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036047",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378441",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 158241,
-          "ok": true
-        },
-        {
-          "name": "Fuzz dev-proxy",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036060",
-          "seconds": 600,
-          "seed": 11761463,
-          "runs": 269331,
+          "seed": 221825530,
+          "runs": 273924,
           "ok": true
         },
         {
           "name": "Fuzz cli-arguments",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036071",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378446",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 971541,
+          "seed": 221825530,
+          "runs": 753924,
           "ok": true
         },
         {
-          "name": "Fuzz ui-patch",
+          "name": "Fuzz tar",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036081",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378460",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 292836,
+          "seed": 221825530,
+          "runs": 516072,
           "ok": true
         },
         {
           "name": "Fuzz lean-js-wire",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036084",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378462",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 11549057,
+          "seed": 221825530,
+          "runs": 36931751,
+          "ok": true
+        },
+        {
+          "name": "Fuzz dev-proxy",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378466",
+          "seconds": 600,
+          "seed": 221825530,
+          "runs": 349890,
+          "ok": true
+        },
+        {
+          "name": "Fuzz ui-patch",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378490",
+          "seconds": 600,
+          "seed": 221825530,
+          "runs": 245184,
+          "ok": true
+        },
+        {
+          "name": "Fuzz serverless-http",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378508",
+          "seconds": 600,
+          "seed": 221825530,
+          "runs": 201502,
           "ok": true
         },
         {
           "name": "Fuzz project-files",
           "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036115",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378555",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 7053,
+          "seed": 221825530,
+          "runs": 19224,
           "ok": false
         },
         {
-          "name": "Fuzz tar",
-          "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036149",
-          "seconds": 600,
-          "seed": 11761463,
-          "runs": 108294,
-          "ok": false
-        },
-        {
-          "name": "Fuzz serverless-http",
+          "name": "Fuzz ui-decode",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036154",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378583",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 230011,
+          "seed": 221825530,
+          "runs": 326435,
           "ok": true
         },
         {
           "name": "Fuzz edge-request",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51551368991/job/159324036265",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51761433058/job/160017378743",
           "seconds": 600,
-          "seed": 11761463,
-          "runs": 50524,
+          "seed": 221825530,
+          "runs": 71469,
           "ok": true
         }
       ]
     },
     "dst": {
       "run": {
-        "id": 51568361156,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156",
+        "id": 51773551819,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-24T11:16:41Z",
+        "date": "2026-12-25T11:24:59Z",
         "conclusion": "success"
       },
       "apps": [
         {
           "name": "porter, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660061",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448474",
           "phases": [
             {
-              "seeds": 4443,
+              "seeds": 6114,
               "failing": 0
             },
             {
-              "seeds": 2365,
+              "seeds": 3164,
               "failing": 0
             }
           ],
-          "seeds": 6808,
-          "failing": 0
-        },
-        {
-          "name": "tandem, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660112",
-          "phases": [
-            {
-              "seeds": 437,
-              "failing": 0
-            },
-            {
-              "seeds": 275,
-              "failing": 0
-            }
-          ],
-          "seeds": 712,
-          "failing": 0
-        },
-        {
-          "name": "ledger on headless Firefox, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660140",
-          "phases": [
-            {
-              "seeds": 317,
-              "failing": 0
-            }
-          ],
-          "seeds": 317,
+          "seeds": 9278,
           "failing": 0
         },
         {
           "name": "ledger, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660149",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448483",
           "phases": [
             {
-              "seeds": 9883,
+              "seeds": 6985,
               "failing": 0
             },
             {
-              "seeds": 8012,
+              "seeds": 5535,
               "failing": 0
             }
           ],
-          "seeds": 17895,
+          "seeds": 12520,
           "failing": 0
         },
         {
-          "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
+          "name": "tandem, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660162",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448513",
           "phases": [
             {
-              "seeds": 656,
+              "seeds": 422,
+              "failing": 0
+            },
+            {
+              "seeds": 264,
               "failing": 0
             }
           ],
-          "seeds": 656,
-          "failing": 0
-        },
-        {
-          "name": "ledger on headless Chromium, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660205",
-          "phases": [
-            {
-              "seeds": 491,
-              "failing": 0
-            }
-          ],
-          "seeds": 491,
+          "seeds": 686,
           "failing": 0
         },
         {
           "name": "ledger on headless WebKit, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51568361156/job/159380660251",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448519",
           "phases": [
             {
-              "seeds": 468,
+              "seeds": 474,
               "failing": 0
             }
           ],
-          "seeds": 468,
+          "seeds": 474,
+          "failing": 0
+        },
+        {
+          "name": "ledger on headless Chromium, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448552",
+          "phases": [
+            {
+              "seeds": 506,
+              "failing": 0
+            }
+          ],
+          "seeds": 506,
+          "failing": 0
+        },
+        {
+          "name": "ledger on headless Firefox, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448563",
+          "phases": [
+            {
+              "seeds": 329,
+              "failing": 0
+            }
+          ],
+          "seeds": 329,
+          "failing": 0
+        },
+        {
+          "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51773551819/job/160056448602",
+          "phases": [
+            {
+              "seeds": 662,
+              "failing": 0
+            }
+          ],
+          "seeds": 662,
           "failing": 0
         }
       ]
     },
     "differential": {
       "run": {
-        "id": 51570171008,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/51570171008",
+        "id": 51775124456,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/51775124456",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-24T10:56:16Z",
+        "date": "2026-12-25T11:06:21Z",
         "conclusion": "failure"
       },
       "jobs": []
@@ -1791,26 +1791,26 @@
     },
     "coverage": {
       "run": {
-        "id": 51534578537,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/51534578537",
+        "id": 51748438174,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/51748438174",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-24T07:21:04Z",
+        "date": "2026-12-25T07:37:47Z",
         "conclusion": "failure"
       },
       "jobs": [
         {
           "name": "unit / unit",
           "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/51534578537/job/159268764055"
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/51748438174/job/159975582698"
         }
       ]
     },
     "campaigns": {
       "nights": 0,
-      "endedOn": "2026-12-24",
+      "endedOn": "2026-12-25",
       "why": "differential.yml failure; fuzz.yml failure",
-      "run": "https://github.com/Tks2k4/lasm/actions/runs/51570171008"
+      "run": "https://github.com/Tks2k4/lasm/actions/runs/51775124456"
     },
     "apps": [
       {
@@ -2122,13 +2122,13 @@
       "item": 4,
       "name": "Campaigns",
       "status": "observed",
-      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-24: differential.yml failure; fuzz.yml failure"
+      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-25: differential.yml failure; fuzz.yml failure"
     },
     {
       "item": 5,
       "name": "Flakes",
       "status": "met",
-      "measured": "no test is quarantined, and none was since 2026-12-10 (test/quarantine.json's git history)"
+      "measured": "no test is quarantined, and none was since 2026-12-11 (test/quarantine.json's git history)"
     },
     {
       "item": 6,
