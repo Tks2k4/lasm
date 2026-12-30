@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "about": "Lasm test evidence (scripts/evidence/page.mjs). \"ci\" holds what CI measured, read from the GitHub API at generatedAt; \"repository\" holds what is recorded in the repository and checked by CI on every change. Rendered as content/learn/test-evidence.md.",
-  "generatedAt": "2026-12-29T18:16:15.419Z",
+  "generatedAt": "2026-12-30T17:57:40.145Z",
   "repository": "Tks2k4/lasm",
-  "commit": "cd2ddbd1eb537d1018bb0eafc7525d555f465239",
+  "commit": "6ae4269c3d341c9fba40470baaa7dda09c08fa06",
   "repository_facts": {
     "platformLevels": {
       "L0": "It builds",
@@ -303,7 +303,7 @@
     "quarantine": [],
     "quarantineHistory": {
       "days": 14,
-      "since": "2026-12-15",
+      "since": "2026-12-16",
       "commits": 0,
       "entries": []
     },
@@ -394,21 +394,21 @@
             "level": "L2",
             "workflow": "conduit.yml",
             "job": "^API on Node ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626622"
           },
           {
             "level": "L3",
             "workflow": "conduit.yml",
             "job": "^(API|E2E) on Node",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626622"
           },
           {
             "level": "L3",
             "workflow": "ledger.yml",
             "job": "^Differential test against TigerBeetle",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626636"
           },
           {
@@ -449,8 +449,8 @@
             "level": "L1",
             "workflow": "bun-deno-published.yml",
             "job": "^Published packages with Bun and Deno ",
-            "why": "Published packages with Bun and Deno darwin-arm64: cancelled; Published packages with Bun and Deno darwin-x64: cancelled",
-            "run": "https://github.com/Tks2k4/lasm/actions/runs/52572829122"
+            "why": "Published packages with Bun and Deno darwin-x64: cancelled; Published packages with Bun and Deno darwin-arm64: cancelled",
+            "run": "https://github.com/Tks2k4/lasm/actions/runs/52797484953"
           },
           {
             "level": "L2",
@@ -470,14 +470,14 @@
             "level": "L2",
             "workflow": "conduit.yml",
             "job": "^API on Bun ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626622"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno 2\\.",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -525,14 +525,14 @@
             "level": "L2",
             "workflow": "conduit.yml",
             "job": "^API on Cloudflare Workers ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626622"
           },
           {
             "level": "L3",
             "workflow": "conduit.yml",
             "job": "^(API|E2E) on Cloudflare Workers ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626622"
           },
           {
@@ -566,14 +566,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Vercel (Functions|Edge) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Vercel (Functions|Edge) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
@@ -587,7 +587,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Vercel (Functions|Edge) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -607,14 +607,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Netlify (Functions|Edge) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Netlify (Functions|Edge) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
@@ -628,7 +628,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Netlify (Functions|Edge) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -648,14 +648,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno Deploy ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno Deploy ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
@@ -669,7 +669,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno Deploy ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -689,14 +689,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Supabase Edge Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Supabase Edge Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
@@ -710,7 +710,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Supabase Edge Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -751,7 +751,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^AWS Lambda ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -771,14 +771,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Azure Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Azure Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
@@ -792,7 +792,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Azure Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -812,14 +812,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Google Cloud Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Google Cloud Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           },
           {
@@ -833,7 +833,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Google Cloud Functions ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -874,7 +874,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Fastly Compute ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -908,7 +908,7 @@
             "level": "L1",
             "workflow": "folio.yml",
             "job": "^The folio command on WASI ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626773"
           },
           {
@@ -929,7 +929,7 @@
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^(wasi-http|Spin) ",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626837"
           }
         ]
@@ -977,7 +977,7 @@
             "level": "L3",
             "workflow": "conduit.yml",
             "job": "^E2E on Node, (chromium|firefox|webkit)$",
-            "why": "newest run is 31 days old",
+            "why": "newest run is 32 days old",
             "run": "https://github.com/Tks2k4/lasm/actions/runs/46137626622"
           },
           {
@@ -1074,11 +1074,11 @@
         "workflow": "ci-nightly.yml",
         "what": "the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress",
         "run": {
-          "id": 52478661621,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52478661621",
+          "id": 52706148182,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52706148182",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T08:10:17Z",
+          "date": "2026-12-30T07:51:32Z",
           "conclusion": "failure"
         }
       },
@@ -1087,11 +1087,11 @@
         "workflow": "nightly.yml",
         "what": "the upstream Lean suite and the ecosystem",
         "run": {
-          "id": 52556042666,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52556042666",
+          "id": 52777745119,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52777745119",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T16:03:18Z",
+          "date": "2026-12-30T15:27:34Z",
           "conclusion": "failure"
         }
       },
@@ -1100,11 +1100,11 @@
         "workflow": "differential.yml",
         "what": "60-minute differential campaigns, both profiles; macOS jobs",
         "run": {
-          "id": 52512805795,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52512805795",
+          "id": 52738583294,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52738583294",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T11:40:43Z",
+          "date": "2026-12-30T11:16:27Z",
           "conclusion": "failure"
         }
       },
@@ -1113,11 +1113,11 @@
         "workflow": "fuzz.yml",
         "what": "boundary fuzzing campaigns",
         "run": {
-          "id": 52494327056,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056",
+          "id": 52722945101,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T10:20:05Z",
+          "date": "2026-12-30T10:10:33Z",
           "conclusion": "failure"
         }
       },
@@ -1126,11 +1126,11 @@
         "workflow": "mutation.yml",
         "what": "mutation testing of every module",
         "run": {
-          "id": 52535355451,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451",
+          "id": 52756207686,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T15:09:33Z",
+          "date": "2026-12-30T14:03:03Z",
           "conclusion": "success"
         }
       },
@@ -1139,11 +1139,11 @@
         "workflow": "dst-nightly.yml",
         "what": "deterministic simulation of the example apps, random seeds",
         "run": {
-          "id": 52510198775,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775",
+          "id": 52735849454,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T11:56:18Z",
+          "date": "2026-12-30T11:31:55Z",
           "conclusion": "success"
         }
       },
@@ -1152,11 +1152,11 @@
         "workflow": "bridge-verification.yml",
         "what": "host bridge: model and schedule fuzzing on four platforms",
         "run": {
-          "id": 52505319200,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52505319200",
+          "id": 52732951709,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52732951709",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T10:55:48Z",
+          "date": "2026-12-30T10:42:19Z",
           "conclusion": "failure"
         }
       },
@@ -1165,11 +1165,11 @@
         "workflow": "tooling.yml",
         "what": "tooling metamorphic builds and fault injection",
         "run": {
-          "id": 52532477563,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52532477563",
+          "id": 52754245142,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52754245142",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T13:38:37Z",
+          "date": "2026-12-30T12:55:05Z",
           "conclusion": "failure"
         }
       },
@@ -1178,11 +1178,11 @@
         "workflow": "folio-nightly.yml",
         "what": "Folio campaign",
         "run": {
-          "id": 52513639569,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52513639569",
+          "id": 52739424973,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52739424973",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T11:46:10Z",
+          "date": "2026-12-30T11:22:17Z",
           "conclusion": "success"
         }
       },
@@ -1191,11 +1191,11 @@
         "workflow": "porter-nightly.yml",
         "what": "Porter campaign",
         "run": {
-          "id": 52512502431,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52512502431",
+          "id": 52738382713,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52738382713",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T11:39:04Z",
+          "date": "2026-12-30T11:15:37Z",
           "conclusion": "success"
         }
       },
@@ -1204,11 +1204,11 @@
         "workflow": "tandem-nightly.yml",
         "what": "Tandem campaign",
         "run": {
-          "id": 52531261249,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52531261249",
+          "id": 52753535830,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52753535830",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T13:31:56Z",
+          "date": "2026-12-30T12:51:07Z",
           "conclusion": "success"
         }
       },
@@ -1217,11 +1217,11 @@
         "workflow": "installation-confidence.yml",
         "what": "cold installation on every platform",
         "run": {
-          "id": 52509139789,
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52509139789",
+          "id": 52735228260,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735228260",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-29T11:33:56Z",
+          "date": "2026-12-30T11:11:41Z",
           "conclusion": "failure"
         }
       },
@@ -1247,99 +1247,63 @@
     ],
     "mutation": {
       "run": {
-        "id": 52535355451,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451",
+        "id": 52756207686,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-29T15:09:33Z",
+        "date": "2026-12-30T14:03:03Z",
         "conclusion": "success"
       },
       "modules": [
         {
+          "name": "module (link-driver)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332506",
+          "module": "link-driver",
+          "score": 93,
+          "mutants": 3288,
+          "threshold": 93
+        },
+        {
           "name": "module (build-service)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539376999",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332507",
           "module": "build-service",
           "score": 94.3,
           "mutants": 464,
           "threshold": 94
         },
         {
-          "name": "module (edge-glue)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377023",
-          "module": "edge-glue",
-          "score": 97.1,
-          "mutants": 1355,
-          "threshold": 97
-        },
-        {
           "name": "module (target-link)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377032",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332536",
           "module": "target-link",
-          "score": 91.1,
+          "score": 91.2,
           "mutants": 2184,
-          "threshold": 91
-        },
-        {
-          "name": "module (host-bridge)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377040",
-          "module": "host-bridge",
-          "score": 96.6,
-          "mutants": 895,
-          "threshold": 96
-        },
-        {
-          "name": "module (notices)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377050",
-          "module": "notices",
-          "score": 91.5,
-          "mutants": 475,
           "threshold": 91
         },
         {
           "name": "module (downloads)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377066",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332543",
           "module": "downloads",
-          "score": 89.7,
+          "score": 89.8,
           "mutants": 2408,
           "threshold": 89
         },
         {
           "name": "module (tar)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377071",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332547",
           "module": "tar",
-          "score": 90.7,
-          "mutants": 871,
+          "score": 90.6,
+          "mutants": 870,
           "threshold": 90
-        },
-        {
-          "name": "module (serverless)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377082",
-          "module": "serverless",
-          "score": 89.8,
-          "mutants": 845,
-          "threshold": 88
-        },
-        {
-          "name": "module (cli)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377118",
-          "module": "cli",
-          "score": 95.8,
-          "mutants": 1722,
-          "threshold": 95
         },
         {
           "name": "module (ui-dom)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377124",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332555",
           "module": "ui-dom",
           "score": 94.1,
           "mutants": 749,
@@ -1348,346 +1312,382 @@
         {
           "name": "module (init)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377126",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332559",
           "module": "init",
           "score": 97.7,
           "mutants": 965,
           "threshold": 97
         },
         {
-          "name": "module (dev)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377139",
-          "module": "dev",
-          "score": 92,
-          "mutants": 1621,
-          "threshold": 91
-        },
-        {
-          "name": "module (browser)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377159",
-          "module": "browser",
-          "score": 96.1,
-          "mutants": 1334,
-          "threshold": 96
-        },
-        {
-          "name": "module (toolchains)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377174",
-          "module": "toolchains",
-          "score": 89.3,
-          "mutants": 1676,
-          "threshold": 89
-        },
-        {
           "name": "module (node-serve)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377184",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332567",
           "module": "node-serve",
           "score": 80.6,
           "mutants": 392,
           "threshold": 80
         },
         {
+          "name": "module (cli)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332573",
+          "module": "cli",
+          "score": 95.8,
+          "mutants": 1722,
+          "threshold": 95
+        },
+        {
+          "name": "module (host-bridge)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332600",
+          "module": "host-bridge",
+          "score": 96.6,
+          "mutants": 895,
+          "threshold": 96
+        },
+        {
+          "name": "module (native-files)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332612",
+          "module": "native-files",
+          "score": 88.5,
+          "mutants": 1805,
+          "threshold": 88
+        },
+        {
+          "name": "module (notices)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332613",
+          "module": "notices",
+          "score": 91.5,
+          "mutants": 475,
+          "threshold": 91
+        },
+        {
           "name": "module (application-sources)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377193",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332615",
           "module": "application-sources",
           "score": 85,
           "mutants": 4006,
           "threshold": 85
         },
         {
-          "name": "module (edge-build)",
+          "name": "module (dev)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377197",
-          "module": "edge-build",
-          "score": 90.1,
-          "mutants": 1200,
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332632",
+          "module": "dev",
+          "score": 92,
+          "mutants": 1621,
+          "threshold": 91
+        },
+        {
+          "name": "module (toolchains)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332646",
+          "module": "toolchains",
+          "score": 89.3,
+          "mutants": 1676,
           "threshold": 89
+        },
+        {
+          "name": "module (browser)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332648",
+          "module": "browser",
+          "score": 96.1,
+          "mutants": 1334,
+          "threshold": 96
+        },
+        {
+          "name": "module (serverless)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332656",
+          "module": "serverless",
+          "score": 89.8,
+          "mutants": 845,
+          "threshold": 88
+        },
+        {
+          "name": "module (project-files)",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332671",
+          "module": "project-files",
+          "score": 100,
+          "mutants": 166,
+          "threshold": 100
         },
         {
           "name": "module (wasi-build)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377209",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332675",
           "module": "wasi-build",
           "score": 95.7,
           "mutants": 937,
           "threshold": 95
         },
         {
-          "name": "module (link-driver)",
+          "name": "module (edge-build)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377239",
-          "module": "link-driver",
-          "score": 93,
-          "mutants": 3288,
-          "threshold": 93
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332687",
+          "module": "edge-build",
+          "score": 90.1,
+          "mutants": 1200,
+          "threshold": 89
         },
         {
           "name": "module (application-output)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377240",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332689",
           "module": "application-output",
           "score": 92.2,
           "mutants": 2155,
           "threshold": 92
         },
         {
-          "name": "module (native-files)",
+          "name": "module (edge-glue)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377264",
-          "module": "native-files",
-          "score": 88.6,
-          "mutants": 1805,
-          "threshold": 88
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332694",
+          "module": "edge-glue",
+          "score": 97.1,
+          "mutants": 1355,
+          "threshold": 97
         },
         {
           "name": "module (node-host)",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377272",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52756207686/job/163285332713",
           "module": "node-host",
           "score": 86,
-          "mutants": 3802,
+          "mutants": 3801,
           "threshold": 86
-        },
-        {
-          "name": "module (project-files)",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52535355451/job/162539377277",
-          "module": "project-files",
-          "score": 100,
-          "mutants": 166,
-          "threshold": 100
         }
       ]
     },
     "fuzz": {
       "run": {
-        "id": 52494327056,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056",
+        "id": 52722945101,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-29T10:20:05Z",
+        "date": "2026-12-30T10:10:33Z",
         "conclusion": "failure"
       },
       "targets": [
         {
-          "name": "Fuzz cli-arguments",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135839",
+          "name": "Fuzz project-files",
+          "conclusion": "failure",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065451",
           "seconds": 600,
-          "seed": 954719528,
-          "runs": 942918,
-          "ok": true
+          "seed": 1183337573,
+          "runs": 136805,
+          "ok": false
         },
         {
-          "name": "Fuzz lean-js-wire",
+          "name": "Fuzz dev-proxy",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135860",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065457",
           "seconds": 600,
-          "seed": 954719528,
-          "runs": 28542339,
-          "ok": true
-        },
-        {
-          "name": "Fuzz ui-decode",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135894",
-          "seconds": 600,
-          "seed": 954719528,
-          "runs": 297725,
+          "seed": 1183337573,
+          "runs": 339678,
           "ok": true
         },
         {
           "name": "Fuzz lasm-js-wire",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135904",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065459",
           "seconds": 600,
-          "seed": 954719528,
-          "runs": 285568,
-          "ok": true
-        },
-        {
-          "name": "Fuzz dev-proxy",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135929",
-          "seconds": 600,
-          "seed": 954719528,
-          "runs": 351290,
-          "ok": true
-        },
-        {
-          "name": "Fuzz serverless-http",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135939",
-          "seconds": 600,
-          "seed": 954719528,
-          "runs": 237932,
-          "ok": true
-        },
-        {
-          "name": "Fuzz tar",
-          "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135988",
-          "seconds": 600,
-          "seed": 954719528,
-          "runs": 48505,
-          "ok": false
-        },
-        {
-          "name": "Fuzz edge-request",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135995",
-          "seconds": 600,
-          "seed": 954719528,
-          "runs": 65540,
+          "seed": 1183337573,
+          "runs": 211356,
           "ok": true
         },
         {
           "name": "Fuzz ui-patch",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400135997",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065479",
           "seconds": 600,
-          "seed": 954719528,
-          "runs": 303077,
+          "seed": 1183337573,
+          "runs": 217965,
           "ok": true
         },
         {
-          "name": "Fuzz project-files",
-          "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52494327056/job/162400136095",
+          "name": "Fuzz lean-js-wire",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065489",
           "seconds": 600,
-          "seed": 954719528,
-          "runs": 3652,
+          "seed": 1183337573,
+          "runs": 16595763,
+          "ok": true
+        },
+        {
+          "name": "Fuzz ui-decode",
+          "conclusion": "failure",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065498",
+          "seconds": 600,
+          "seed": 1183337573,
+          "runs": 6214,
           "ok": false
+        },
+        {
+          "name": "Fuzz serverless-http",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065503",
+          "seconds": 600,
+          "seed": 1183337573,
+          "runs": 252043,
+          "ok": true
+        },
+        {
+          "name": "Fuzz tar",
+          "conclusion": "failure",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065519",
+          "seconds": 600,
+          "seed": 1183337573,
+          "runs": 349799,
+          "ok": false
+        },
+        {
+          "name": "Fuzz edge-request",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065543",
+          "seconds": 600,
+          "seed": 1183337573,
+          "runs": 56158,
+          "ok": true
+        },
+        {
+          "name": "Fuzz cli-arguments",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52722945101/job/163173065651",
+          "seconds": 600,
+          "seed": 1183337573,
+          "runs": 960038,
+          "ok": true
         }
       ]
     },
     "dst": {
       "run": {
-        "id": 52510198775,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775",
+        "id": 52735849454,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-29T11:56:18Z",
+        "date": "2026-12-30T11:31:55Z",
         "conclusion": "success"
       },
       "apps": [
         {
-          "name": "porter, random seeds",
+          "name": "ledger on headless Firefox, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453804937",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730633",
           "phases": [
             {
-              "seeds": 4363,
-              "failing": 0
-            },
-            {
-              "seeds": 2344,
+              "seeds": 420,
               "failing": 0
             }
           ],
-          "seeds": 6707,
+          "seeds": 420,
           "failing": 0
         },
         {
           "name": "ledger on headless Chromium, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453804963",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730654",
           "phases": [
             {
-              "seeds": 673,
+              "seeds": 651,
               "failing": 0
             }
           ],
-          "seeds": 673,
-          "failing": 0
-        },
-        {
-          "name": "ledger on headless Firefox, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453804979",
-          "phases": [
-            {
-              "seeds": 395,
-              "failing": 0
-            }
-          ],
-          "seeds": 395,
-          "failing": 0
-        },
-        {
-          "name": "ledger on headless WebKit, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453804980",
-          "phases": [
-            {
-              "seeds": 495,
-              "failing": 0
-            }
-          ],
-          "seeds": 495,
-          "failing": 0
-        },
-        {
-          "name": "tandem, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453804997",
-          "phases": [
-            {
-              "seeds": 313,
-              "failing": 0
-            },
-            {
-              "seeds": 160,
-              "failing": 0
-            }
-          ],
-          "seeds": 473,
+          "seeds": 651,
           "failing": 0
         },
         {
           "name": "ledger, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453805011",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730681",
           "phases": [
             {
-              "seeds": 7457,
+              "seeds": 4044,
               "failing": 0
             },
             {
-              "seeds": 6058,
+              "seeds": 3196,
               "failing": 0
             }
           ],
-          "seeds": 13515,
+          "seeds": 7240,
+          "failing": 0
+        },
+        {
+          "name": "porter, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730682",
+          "phases": [
+            {
+              "seeds": 6207,
+              "failing": 0
+            },
+            {
+              "seeds": 3251,
+              "failing": 0
+            }
+          ],
+          "seeds": 9458,
           "failing": 0
         },
         {
           "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52510198775/job/162453805056",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730684",
           "phases": [
             {
-              "seeds": 633,
+              "seeds": 740,
               "failing": 0
             }
           ],
-          "seeds": 633,
+          "seeds": 740,
+          "failing": 0
+        },
+        {
+          "name": "ledger on headless WebKit, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730691",
+          "phases": [
+            {
+              "seeds": 480,
+              "failing": 0
+            }
+          ],
+          "seeds": 480,
+          "failing": 0
+        },
+        {
+          "name": "tandem, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52735849454/job/163216730695",
+          "phases": [
+            {
+              "seeds": 320,
+              "failing": 0
+            },
+            {
+              "seeds": 183,
+              "failing": 0
+            }
+          ],
+          "seeds": 503,
           "failing": 0
         }
       ]
     },
     "differential": {
       "run": {
-        "id": 52512805795,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/52512805795",
+        "id": 52738583294,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/52738583294",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-29T11:40:43Z",
+        "date": "2026-12-30T11:16:27Z",
         "conclusion": "failure"
       },
       "jobs": []
@@ -1826,26 +1826,26 @@
     },
     "coverage": {
       "run": {
-        "id": 52478661621,
-        "url": "https://github.com/Tks2k4/lasm/actions/runs/52478661621",
+        "id": 52706148182,
+        "url": "https://github.com/Tks2k4/lasm/actions/runs/52706148182",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-29T08:10:17Z",
+        "date": "2026-12-30T07:51:32Z",
         "conclusion": "failure"
       },
       "jobs": [
         {
           "name": "unit / unit",
           "conclusion": "failure",
-          "url": "https://github.com/Tks2k4/lasm/actions/runs/52478661621/job/162347662095"
+          "url": "https://github.com/Tks2k4/lasm/actions/runs/52706148182/job/163117048626"
         }
       ]
     },
     "campaigns": {
       "nights": 0,
-      "endedOn": "2026-12-29",
+      "endedOn": "2026-12-30",
       "why": "differential.yml failure; fuzz.yml failure",
-      "run": "https://github.com/Tks2k4/lasm/actions/runs/52512805795"
+      "run": "https://github.com/Tks2k4/lasm/actions/runs/52738583294"
     },
     "apps": [
       {
@@ -1856,130 +1856,130 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "conduit.yml /^API on Node 24$/: newest run is 31 days old",
-              "conduit.yml /^API on Node 26\\./: newest run is 31 days old",
-              "conduit.yml /^E2E on Node, /: newest run is 31 days old"
+              "conduit.yml /^API on Node 24$/: newest run is 32 days old",
+              "conduit.yml /^API on Node 26\\./: newest run is 32 days old",
+              "conduit.yml /^E2E on Node, /: newest run is 32 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "conduit.yml /^API on Bun /: newest run is 31 days old",
-              "conduit.yml /^E2E on Bun /: newest run is 31 days old"
+              "conduit.yml /^API on Bun /: newest run is 32 days old",
+              "conduit.yml /^E2E on Bun /: newest run is 32 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Deno 2\\./: newest run is 31 days old"
+              "conduit-platforms.yml /^Deno 2\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Docker /: newest run is 31 days old"
+              "conduit-platforms.yml /^Docker /: newest run is 32 days old"
             ]
           },
           {
             "row": "AWS Lambda (.zip, `nodejs24.x`)",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^AWS Lambda \\.zip /: newest run is 31 days old"
+              "conduit-platforms.yml /^AWS Lambda \\.zip /: newest run is 32 days old"
             ]
           },
           {
             "row": "AWS Lambda (container image)",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^AWS Lambda container image /: newest run is 31 days old"
+              "conduit-platforms.yml /^AWS Lambda container image /: newest run is 32 days old"
             ]
           },
           {
             "row": "Vercel Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Vercel Functions /: newest run is 31 days old"
+              "conduit-platforms.yml /^Vercel Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Netlify Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Netlify Functions /: newest run is 31 days old"
+              "conduit-platforms.yml /^Netlify Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Azure Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Azure Functions /: newest run is 31 days old"
+              "conduit-platforms.yml /^Azure Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Google Cloud Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Google Cloud Functions /: newest run is 31 days old"
+              "conduit-platforms.yml /^Google Cloud Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "conduit.yml /^API on Cloudflare Workers /: newest run is 31 days old",
-              "conduit.yml /^E2E on Cloudflare Workers /: newest run is 31 days old"
+              "conduit.yml /^API on Cloudflare Workers /: newest run is 32 days old",
+              "conduit.yml /^E2E on Cloudflare Workers /: newest run is 32 days old"
             ]
           },
           {
             "row": "Vercel Edge",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Vercel Edge /: newest run is 31 days old"
+              "conduit-platforms.yml /^Vercel Edge /: newest run is 32 days old"
             ]
           },
           {
             "row": "Netlify Edge",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Netlify Edge /: newest run is 31 days old"
+              "conduit-platforms.yml /^Netlify Edge /: newest run is 32 days old"
             ]
           },
           {
             "row": "Deno Deploy",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Deno Deploy /: newest run is 31 days old"
+              "conduit-platforms.yml /^Deno Deploy /: newest run is 32 days old"
             ]
           },
           {
             "row": "Supabase Edge Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Supabase Edge Functions /: newest run is 31 days old"
+              "conduit-platforms.yml /^Supabase Edge Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Fastly Compute",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Fastly Compute /: newest run is 31 days old"
+              "conduit-platforms.yml /^Fastly Compute /: newest run is 32 days old"
             ]
           },
           {
             "row": "wasi-http: wasmtime",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^wasi-http \\(wasmtime /: newest run is 31 days old"
+              "conduit-platforms.yml /^wasi-http \\(wasmtime /: newest run is 32 days old"
             ]
           },
           {
             "row": "wasi-http: Spin",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Spin /: newest run is 31 days old"
+              "conduit-platforms.yml /^Spin /: newest run is 32 days old"
             ]
           }
         ]
@@ -1992,72 +1992,72 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "porter.yml /^Oracles and attacks on Node 24$/: newest run is 31 days old",
-              "porter.yml /^Oracles and attacks on Node 26\\./: newest run is 31 days old"
+              "porter.yml /^Oracles and attacks on Node 24$/: newest run is 32 days old",
+              "porter.yml /^Oracles and attacks on Node 26\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Bun 1\\./: newest run is 31 days old"
+              "porter-platforms.yml /^Bun 1\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Deno 2\\./: newest run is 31 days old"
+              "porter-platforms.yml /^Deno 2\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Cloudflare Workers /: newest run is 31 days old"
+              "porter-platforms.yml /^Cloudflare Workers /: newest run is 32 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Docker /: newest run is 31 days old"
+              "porter-platforms.yml /^Docker /: newest run is 32 days old"
             ]
           },
           {
             "row": "AWS Lambda (.zip and container image)",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^AWS Lambda \\.zip /: newest run is 31 days old",
-              "porter-platforms.yml /^AWS Lambda container image /: newest run is 31 days old"
+              "porter-platforms.yml /^AWS Lambda \\.zip /: newest run is 32 days old",
+              "porter-platforms.yml /^AWS Lambda container image /: newest run is 32 days old"
             ]
           },
           {
             "row": "Vercel Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Vercel Functions /: newest run is 31 days old"
+              "porter-platforms.yml /^Vercel Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Netlify Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Netlify Functions /: newest run is 31 days old"
+              "porter-platforms.yml /^Netlify Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Azure Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Azure Functions /: newest run is 31 days old"
+              "porter-platforms.yml /^Azure Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Google Cloud Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Google Cloud Functions /: newest run is 31 days old"
+              "porter-platforms.yml /^Google Cloud Functions /: newest run is 32 days old"
             ]
           }
         ]
@@ -2070,36 +2070,36 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "tandem.yml /^Protocol, Yjs and simulation on Node 24$/: newest run is 31 days old",
-              "tandem.yml /^Protocol, Yjs and simulation on Node 26\\./: newest run is 31 days old"
+              "tandem.yml /^Protocol, Yjs and simulation on Node 24$/: newest run is 32 days old",
+              "tandem.yml /^Protocol, Yjs and simulation on Node 26\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Bun 1\\./: newest run is 31 days old"
+              "tandem-platforms.yml /^Bun 1\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Deno 2\\./: newest run is 31 days old"
+              "tandem-platforms.yml /^Deno 2\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Cloudflare Workers /: newest run is 31 days old"
+              "tandem-platforms.yml /^Cloudflare Workers /: newest run is 32 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Docker /: newest run is 31 days old"
+              "tandem-platforms.yml /^Docker /: newest run is 32 days old"
             ]
           }
         ]
@@ -2112,80 +2112,80 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "ledger.yml /^API and bank workload on Node 24$/: newest run is 31 days old",
-              "ledger.yml /^API and bank workload on Node 26\\./: newest run is 31 days old",
-              "ledger.yml /^Differential test against TigerBeetle /: newest run is 31 days old"
+              "ledger.yml /^API and bank workload on Node 24$/: newest run is 32 days old",
+              "ledger.yml /^API and bank workload on Node 26\\./: newest run is 32 days old",
+              "ledger.yml /^Differential test against TigerBeetle /: newest run is 32 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Bun 1\\./: newest run is 31 days old"
+              "ledger-platforms.yml /^Bun 1\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Deno 2\\./: newest run is 31 days old"
+              "ledger-platforms.yml /^Deno 2\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Cloudflare Workers /: newest run is 31 days old"
+              "ledger-platforms.yml /^Cloudflare Workers /: newest run is 32 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Docker /: newest run is 31 days old"
+              "ledger-platforms.yml /^Docker /: newest run is 32 days old"
             ]
           },
           {
             "row": "AWS Lambda (.zip and container image)",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^AWS Lambda \\.zip /: newest run is 31 days old",
-              "ledger-platforms.yml /^AWS Lambda container image /: newest run is 31 days old"
+              "ledger-platforms.yml /^AWS Lambda \\.zip /: newest run is 32 days old",
+              "ledger-platforms.yml /^AWS Lambda container image /: newest run is 32 days old"
             ]
           },
           {
             "row": "Vercel Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Vercel Functions /: newest run is 31 days old"
+              "ledger-platforms.yml /^Vercel Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Netlify Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Netlify Functions /: newest run is 31 days old"
+              "ledger-platforms.yml /^Netlify Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Azure Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Azure Functions /: newest run is 31 days old"
+              "ledger-platforms.yml /^Azure Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "Google Cloud Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Google Cloud Functions /: newest run is 31 days old"
+              "ledger-platforms.yml /^Google Cloud Functions /: newest run is 32 days old"
             ]
           },
           {
             "row": "WASI (the auditor)",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^The journal auditor on WASI /: newest run is 31 days old"
+              "ledger-platforms.yml /^The journal auditor on WASI /: newest run is 32 days old"
             ]
           }
         ]
@@ -2198,46 +2198,46 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "folio.yml /^The folio command on Node 24$/: newest run is 31 days old",
-              "folio.yml /^The folio command on Node 26\\./: newest run is 31 days old",
-              "folio.yml /^CommonMark examples and commonmark\\.js on Node 24$/: newest run is 31 days old",
-              "folio.yml /^CommonMark examples and commonmark\\.js on Node 26\\./: newest run is 31 days old"
+              "folio.yml /^The folio command on Node 24$/: newest run is 32 days old",
+              "folio.yml /^The folio command on Node 26\\./: newest run is 32 days old",
+              "folio.yml /^CommonMark examples and commonmark\\.js on Node 24$/: newest run is 32 days old",
+              "folio.yml /^CommonMark examples and commonmark\\.js on Node 26\\./: newest run is 32 days old"
             ]
           },
           {
             "row": "WASI: wasmtime 49.0.4, wasmer 7.4.2, `node:wasi`",
             "ok": false,
             "unmet": [
-              "folio.yml /^The folio command on WASI /: newest run is 31 days old",
-              "folio-platforms.yml /^The 652 CommonMark examples on WASI /: newest run is 31 days old"
+              "folio.yml /^The folio command on WASI /: newest run is 32 days old",
+              "folio-platforms.yml /^The 652 CommonMark examples on WASI /: newest run is 32 days old"
             ]
           },
           {
             "row": "Fastly Compute",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^Fastly Compute /: newest run is 31 days old"
+              "folio-platforms.yml /^Fastly Compute /: newest run is 32 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^Cloudflare Workers /: newest run is 31 days old"
+              "folio-platforms.yml /^Cloudflare Workers /: newest run is 32 days old"
             ]
           },
           {
             "row": "Deno Deploy",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^Deno Deploy's build /: newest run is 31 days old"
+              "folio-platforms.yml /^Deno Deploy's build /: newest run is 32 days old"
             ]
           },
           {
             "row": "Browsers: Chromium, Firefox, WebKit",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^The 652 CommonMark examples in headless /: newest run is 31 days old"
+              "folio-platforms.yml /^The 652 CommonMark examples in headless /: newest run is 32 days old"
             ]
           }
         ]
@@ -2267,13 +2267,13 @@
       "item": 4,
       "name": "Campaigns",
       "status": "observed",
-      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-29: differential.yml failure; fuzz.yml failure"
+      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-30: differential.yml failure; fuzz.yml failure"
     },
     {
       "item": 5,
       "name": "Flakes",
       "status": "met",
-      "measured": "no test is quarantined, and none was since 2026-12-15 (test/quarantine.json's git history)"
+      "measured": "no test is quarantined, and none was since 2026-12-16 (test/quarantine.json's git history)"
     },
     {
       "item": 6,
